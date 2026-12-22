@@ -1,6 +1,8 @@
 ![TitanLauncher](assets/titanlauncher.png)
 
-Install, update and open **FrameForge**, **TitanMesh**, **TitanFuse** and **TitanTools** from one desktop library. TitanLauncher does not require a license. Each app handles its own activation.
+Install, update and open **FrameForge**, **TitanMesh**, **TitanFuse** and
+**TitanTools** from one desktop library. TitanLauncher does not require a
+license. Each app handles its own activation.
 
 [Browse TitanLauncher releases](https://github.com/OpenSpeleo/TitanLauncher-Releases/releases)
 
